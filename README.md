@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Sumit Narang
-**Senior Quality Engineer** | Test Automation | API & AI | CI/CD |  Performance Testing | PSPO I
+Senior QA Engineer  & QA Lead ·  Functional & Automation Testing  ·  API & Performance Testing  ·  AI Testing  ·  PSM I  ·  PSPO I
 
 
 
