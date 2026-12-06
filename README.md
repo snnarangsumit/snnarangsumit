@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Sumit Narang
-Senior Test Lead | Test Automation & AI | Business Analysis | PSPO I™
+Senior Test Lead | Test Automation Architect & AI | Business Analysis | PSPO I™
 
 
 
 ## 💼 About Me
-Senior Quality Engineer with 14+ years of experience delivering high-quality software across Web, API, Mobile and Enterprise platforms in Banking, Financial Services, Healthcare, Insurance, and Digital Products.
+Senior Test Lead and Test Automation Architect with 15+ years of experience delivering high-quality software across Web, API, Mobile and Enterprise platforms in Banking, Financial Services, Healthcare, Insurance, and Digital Products.
 
 I specialize in building **automation-first, scalable frameworks** that improve coverage, accelerate release cycles, and reduce production risks.
 
